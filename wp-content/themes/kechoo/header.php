@@ -10,6 +10,7 @@
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 	<?php wp_head(); ?>
+  <script defer src="https://m.dyordo.com/s.js" data-website-id="54b8388b-e690-4137-b630-156d682a8807" data-domains="kechoo.com,www.kechoo.com"></script>
 </head>
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
